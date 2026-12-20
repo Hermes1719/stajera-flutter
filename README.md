@@ -19,8 +19,8 @@ Android Studio'da **File > Open** seçip `StajEra-Flutter-Proje` klasörünü a�
 
 - `lib/main.dart` mobil ekranları ve demo akışlarını içerir.
 - `test/widget_test.dart` ekran ve başvuru akışı için widget testlerini içerir.
-- `docs/StajEra-Tanitim.pptx` ürün konsepti sunumudur.
 - `pubspec.yaml` Flutter bağımlılıklarını tanımlar.
+- PowerPoint sunumu öğrenci numaraları içerdiği için bu depoya eklenmemiştir; teslim klasöründe yer alır.
 
 ## Demo ve gizlilik sınırları
 
@@ -31,4 +31,3 @@ CV ekranı yerel bir metin şablonuyla taslak hazırlar. Canlı bir yapay zekâ 
 ## APK notu
 
 Teslim klasöründeki `StajEra.apk` önceki kaynak sürümünden üretilmiştir. Bu klasördeki son kod değişikliklerini içermez. Güncel kodu çalıştırmak veya yeni APK üretmek için bu projeyi Android Studio'da açıp Flutter SDK erişimi sağlandıktan sonra Run ya da Build APK komutunu kullanın. APK test imzası taşır ve mağaza dağıtımına hazır değildir.
-
